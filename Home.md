@@ -3,9 +3,10 @@
 ***
 
 ## Informations
-User: hello-robot
-Passwd: hello2020
-
+```
+user: hello-robot
+passwd: hello2020
+```
 The official doc:
 https://docs.hello-robot.com/
 https://docs.hello-robot.com/quick_start_guide/
