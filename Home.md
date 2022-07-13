@@ -23,7 +23,7 @@ http://intuitivecomputing.jhu.edu/stretch-web-app/#/controller
 
 
 ## stretch_ros
-The official code are in `stretch_ros` repo. Currently on the stretch, the remote origin is set to https://github.com/yuxiang-gao/stretch_ros and upstream is set to https://github.com/hello-robot/stretch_ros.git in order to sync local change while being able to get updates from the official repo.
+The official code are in `stretch_ros` repo. Currently on the stretch, the remote origin is set to https://github.com/yuxiang-gao/stretch_ros (I would suggest fork this repo and replace the origin in the local repo if you want to make any more updates) and upstream is set to https://github.com/hello-robot/stretch_ros.git in order to sync local change (mainly updates to the robot description files based on our modification) while being able to get updates from the official repo.
 
 To update stretch_ros:
 ```bash
