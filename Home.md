@@ -89,7 +89,7 @@ rviz -d navigation.rviz
 
 **Tips:** To find out the map coordinates of a specific location, publish the point using rviz and see the terminal output. An example of the results: `Position(0.23,0.808,0.000), Orientation(0,0,0.951,0.31)`
 
-# Main statemachine 
+## Main statemachine 
 When the navigation is launched, run:
 ```
 rosrun sp_core state_machine_node
