@@ -54,7 +54,7 @@ roslaunch stretch_navigation  mapping.launch rviz:=false
 ```
 and on the local machine, run `rviz -d octomap_mapper.rviz`
 
-3. Then use keyboard (i,j,l,, for forward left, right, and back) drive the robot around until the map is complete, then save the map by running: 
+3. Then use keyboard (i,j,l,, for forward left, right, and back) drive the robot around until the map is complete, then save the map by running on stretch: 
 ```
 rosrun map_server map_saver -f /home/hello-robot/catkin_ws/src/sterile_processing/sp_navigation/maps/map_<name>
 ```
@@ -71,7 +71,7 @@ roslaunch sp_navigation octomapping.launch
 2. On the local machine, launch rviz, and use `2d Pose estimation` option to give a reasonable starting point, so that the robot's current location align with the 2d map:
 `rviz -d octomap_mapper.rviz`
 
-3. Drive the robot around to finish mapping and save:
+3. Drive the robot around to finish mapping and save on stretch:
 ```
 rosrun octomap_server octomap_saver -f /home/hello-robot/catkin_ws/src/sterile_processing/sp_navigation/maps/octo_<map_name>.bt
 ```
@@ -83,14 +83,14 @@ On stretch:
 ```
 roslaunch sp_core run.launch
 ```
-On local Ubuntu machien:
+On local Ubuntu machine:
 ```
 rviz -d navigation.rviz
 ```
 
 **Tips:** To find out the map coordinates of a specific location, publish the point using rviz and see the terminal output. An example of the results: `Position(0.23,0.808,0.000), Orientation(0,0,0.951,0.31)`
 
-## Main statemachine 
+## Main state machine 
 When the navigation is launched, run:
 ```
 rosrun sp_core state_machine_node
