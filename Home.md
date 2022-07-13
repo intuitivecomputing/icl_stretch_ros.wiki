@@ -105,7 +105,7 @@ All three of these can be accessed through the web-based interface as well. (the
 There is also a gui for service call:
 `rosrun rqt_service_caller rqt_service_caller`
 
-## Calibration for the grasping:
+## Calibration for the grasping
 The states in the state machine are defined in `src/custom_states.py`. 
 There are a few offsets that needs to be calibrated for better grasping:
 
